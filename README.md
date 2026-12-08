@@ -1,7 +1,7 @@
 ## Olá, eu sou o Roberto👋
 
-- 🔭 Desenvolvendo projetos de front-end / developing front-end projects.
-- 🌱 Aprendendo/Learning React.
+- 🔭 Desenvolvendo projetos de automação / developing automation projects.
+- 🌱 Aprendendo/Learning python.
 - 😄 Pronomes/Pronouns: Ele/Dele -- He/Him.
   
 <div style="display: inline_block"><br>
