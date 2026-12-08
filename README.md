@@ -14,8 +14,6 @@
 </div>
 
  ##
-
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=robertoviolato&size_weight=0.5&count_weight=0.5&theme=radical)](https://github.com/robertoviolato/github-readme-stats) 
  
 <div> 
   <a href="https://www.instagram.com/robertopickart/?hl=pt-br" target="_blank"><img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" target="_blank"></a> 
